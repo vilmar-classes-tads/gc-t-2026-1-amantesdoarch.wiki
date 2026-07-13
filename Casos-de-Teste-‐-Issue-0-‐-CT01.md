@@ -4,6 +4,7 @@
 
 **Pré-condições:**
 * O sistema deve estar acessível
+* O usuário deve estar na tela de cadastro de usuários
 
 **Dados:**
 * Nome: José da Silva
