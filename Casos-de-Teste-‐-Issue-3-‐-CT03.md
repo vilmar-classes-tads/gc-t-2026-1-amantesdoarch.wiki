@@ -1,6 +1,9 @@
 **ID:** CT-03
+
 **Título:** Adição de membro da equipe com sucesso
+
 **Pré-condições:**
+
 * O sistema deve estar acessível e o usuário autenticado.
 * O usuário deve estar na tela de gerenciamento de "Equipe".
 
