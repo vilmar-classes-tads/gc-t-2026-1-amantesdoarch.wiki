@@ -1,5 +1,3 @@
-# Caso de Teste - Gerenciamento de Equipe / Planos de Trabalho
-
 **ID:** CT-01
 
 **Título:** Tentativa de adição de plano de trabalho/membro excedendo o limite permitido
