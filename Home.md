@@ -30,4 +30,4 @@
 
 ## Issue 3
 
-* [PLACEHOLDER] (https://www.google.com)
+* [PLACEHOLDER](https://www.google.com)
