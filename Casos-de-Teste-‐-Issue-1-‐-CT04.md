@@ -1,4 +1,4 @@
-**ID:** CT-10
+**ID:** CT-04
 
 **Título:** Visualização da listagem de editais na área administrativa
 
