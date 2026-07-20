@@ -17,5 +17,5 @@
 
 | Passo | Ação/Passos | Resultado Esperado |
 |---|---|---|
-| 1 | Usuário preenche todos os dados para um novo plano de trabalho/membro (Nome, CPF, Função, CH) | Os dados são preenchidos nos respectivos campos do formulário |
+| 1 | Usuário preenche todos os dados para um novo plano de trabalho/membro (CPF, Função, CH) | Os dados são preenchidos nos respectivos campos do formulário |
 | 2 | Usuário clica no botão de "Adicionar" ou "Salvar" | O sistema exibe uma mensagem informando que está faltando preencher o campo "nome"|
