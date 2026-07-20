@@ -27,3 +27,7 @@
 * [CF-02](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT02)
 * [CF-03](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT03)
 * [CF-04](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT04)
+
+## Issue 3
+
+* [PLACEHOLDER] (https://www.google.com)
