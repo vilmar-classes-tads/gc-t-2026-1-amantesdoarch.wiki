@@ -1,33 +1,85 @@
-# Links diretos para os Casos de Teste:
+# Casos de Teste
 
-## Issue 0
+Abaixo estão organizados todos os **46 casos de teste**, distribuídos entre as 5 issues do projeto. Clique em cada issue para expandir/recolher a lista de casos de teste correspondente.
 
-* [CF-01](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT01)
-* [CF-02](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT02)
-* [CF-03](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT03)
-* [CF-04](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT04)
-* [CF-05](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT05)
-* [CF-06](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT06)
-* [CF-07](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT07)
-* [CF-08](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT08)
-* [CF-09](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT09)
-* [CF-10](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT10)
-* [CF-11](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-0-%E2%80%90-CT11)
+---
 
-## Issue 1
+<details>
+<summary><strong>Issue 0 (11 casos de teste)</strong></summary>
 
-* [CF-01](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT01)
-* [CF-02](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT02)
-* [CF-03](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT03)
-* [CF-04](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-1-%E2%80%90-CT04)
+* [ct-01](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-0-%E2%80%90-CT01)
+* [ct-02](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-0-%E2%80%90-CT02)
+* [ct-03](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-0-%E2%80%90-CT03)
+* [ct-04](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-0-%E2%80%90-CT04)
+* [ct-05](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-0-%E2%80%90-CT05)
+* [ct-06](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-0-%E2%80%90-CT06)
+* [ct-07](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-0-%E2%80%90-CT07)
+* [ct-08](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-0-%E2%80%90-CT08)
+* [ct-09](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-0-%E2%80%90-CT09)
+* [ct-10](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-0-%E2%80%90-CT10)
+* [ct-11](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-0-%E2%80%90-CT11)
 
-## Issue 2
+</details>
 
-* [CF-01](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT01)
-* [CF-02](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT02)
-* [CF-03](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT03)
-* [CF-04](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Casos-de-Teste-%E2%80%90-Issue-2-%E2%80%90-CT04)
+<details>
+<summary><strong>Issue 1 (5 casos de teste)</strong></summary>
 
-## Issue 3
+* [ct-12](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-1-%E2%80%90-CT01)
+* [ct-13](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-1-%E2%80%90-CT02)
+* [ct-14](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-1-%E2%80%90-CT03)
+* [ct-15](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-1-%E2%80%90-CT04)
+* [ct-16](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-1-%E2%80%90-CT05)
 
-* [PLACEHOLDER](https://www.google.com)
+</details>
+
+<details>
+<summary><strong>Issue 2 (6 casos de teste)</strong></summary>
+
+* [ct-17](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-2-%E2%80%90-CT01)
+* [ct-18](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-2-%E2%80%90-CT02)
+* [ct-19](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-2-%E2%80%90-CT03)
+* [ct-20](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-2-%E2%80%90-CT04)
+* [ct-21](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-2-%E2%80%90-CT05)
+* [ct-22](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-2-%E2%80%90-CT06)
+
+</details>
+
+<details>
+<summary><strong>Issue 3 (8 casos de teste)</strong></summary>
+
+* [ct-23](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-3-%E2%80%90-CT01)
+* [ct-24](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-3-%E2%80%90-CT02)
+* [ct-25](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-3-%E2%80%90-CT03)
+* [ct-26](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-3-%E2%80%90-CT04)
+* [ct-27](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-3-%E2%80%90-CT05)
+* [ct-28](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-3-%E2%80%90-CT06)
+* [ct-29](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-3-%E2%80%90-CT07)
+* [ct-30](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-3-%E2%80%90-CT08)
+
+</details>
+
+<details>
+<summary><strong>Issue 4 (16 casos de teste)</strong></summary>
+
+* [ct-31](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-4-%E2%80%90-CT01)
+* [ct-32](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-4-%E2%80%90-CT02)
+* [ct-33](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-4-%E2%80%90-CT03)
+* [ct-34](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-4-%E2%80%90-CT04)
+* [ct-35](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-4-%E2%80%90-CT05)
+* [ct-36](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-4-%E2%80%90-CT06)
+* [ct-37](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-4-%E2%80%90-CT07)
+* [ct-38](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-4-%E2%80%90-CT08)
+* [ct-39](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-4-%E2%80%90-CT09)
+* [ct-40](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-4-%E2%80%90-CT10)
+* [ct-41](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-4-%E2%80%90-CT11)
+* [ct-42](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-4-%E2%80%90-CT12)
+* [ct-43](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-4-%E2%80%90-CT13)
+* [ct-44](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-4-%E2%80%90-CT14)
+* [ct-45](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-4-%E2%80%90-CT15)
+* [ct-46](https://github.com/vilmar-classes-tads/gc-t-2026-1-amantesdoarch/wiki/Issue-4-%E2%80%90-CT16)
+
+</details>
+
+---
+
+**Total de casos de teste: 46**
