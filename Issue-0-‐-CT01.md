@@ -1,22 +1,24 @@
-**ID:** CT-01
+<html><head></head><body><p><strong>ID:</strong> CT-01</p>
+<p><strong>Título:</strong> Tentativa de cadastro faltando o campo obrigatório CPF</p>
+<p><strong>Pré-condições:</strong></p>
+<ul>
+<li>O sistema deve estar acessível</li>
+<li>O usuário deve estar na tela de cadastro de usuários</li>
+</ul>
+<p><strong>Dados:</strong></p>
+<ul>
+<li>Nome: José da Silva</li>
+<li>CPF: Null</li>
+<li>E-mail: jose@gmail.com</li>
+<li>Senha: 12345678</li>
+<li>Campus: Recife</li>
+<li>Área de Formação: Ciência da Computação</li>
+<li>Titulação: Doutorado</li>
+</ul>
 
-**Título:** Tentativa de cadastro faltando o campo obrigatório CPF
+Passo | Ação/Passos | Resultado Esperado
+-- | -- | --
+1 | Usuário preenche todos os dados obrigatórios menos o campo CPF | Os dados são preenchidos no sistema
+2 | Usuário clica no botão cadastrar | O sistema valida as informações, não realiza o cadastro, informa que o erro: "Campos obrigatórios não preenchidos" e fica na página
 
-**Pré-condições:**
-* O sistema deve estar acessível
-* O usuário deve estar na tela de cadastro de usuários
-
-**Dados:**
-* Nome: José da Silva
-* CPF: Null
-* E-mail: jose@gmail.com
-* Senha: 12345678
-* Campus: Recife
-* Área de Formação: Ciência da Computação
-* Titulação: Doutorado
-...
-
-| Passo | Ação/Passos | Resultado Esperado |
-|--------|------------|--------------------|
-| 1 | Usuário preenche todos os dados obrigatórios menos o campo CPF | Os dados são preenchidos no sistema | 
-| 2 | Usuário clica no botão cadastrar | O sistema valida as informações, não realiza o cadastro, informa que o erro: "Todos os campos obrigatórios devem ser preenchidos" e fica na página
+</body></html>
